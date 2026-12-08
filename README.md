@@ -2,6 +2,7 @@
 
 ### Table of content
 - [Project overview](#Project-overview)
+- [Key Analytical Takeaways](#Key-Analytical-Takeaways)
 - [Data sources](#Data-sources)
 - [Tools](#Tools)
 - [Data cleaning](#Data-cleaning)
@@ -12,7 +13,7 @@
 ## Project overview
 This dataset contains customer-level records from a telecommunications company. It tracks a fictional telecommunications company's customer profiles to analyze retention and predict churn. Each row represents a single customer with service usage, contract details, billing information, and a binary churn label. The data is structured to track operational, financial, and behavioral health metrics. 
 
-##### Key Analytical Takeaways
+## Key Analytical Takeaways
 
 - Electronic Check Vulnerability: Electronic check is the primary driver of payment-related attrition. Even the better-performing "Yes" group (26.8%) has a higher churn rate than any segment in the other three payment categories.
 - Consistent "Yes" Advantage: Across every single payment method, customers in the "Yes" (blue) category churn at lower rates than those in the "No" (red) category.
