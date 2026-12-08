@@ -52,7 +52,7 @@ This dataset contains customer-level records from a telecommunications company. 
    
 ## Insights
 
-Customer Retention & Churn Dynamics
+### a. Customer Retention & Churn Dynamics
 
 1. The top-right chart (Customer Churn Rate by Contract Type) shows a clear inverse relationship between contract commitment and churn:
 - Month-to-month contracts experience the highest attrition at 28.0%.
@@ -74,7 +74,7 @@ Customer Retention & Churn Dynamics
 <img width="900" height="800" alt="cust_retern" src="https://github.com/user-attachments/assets/fffa2601-8c21-4ac9-b01d-50b484fae0e1" />
 
 
- Core Insights & Analytical Takeaways
+ ### b. Core Insights & Analytical Takeaways
 
 • Utility add-ons create high switching costs. Customers subscribed to utility services (online_backup, online_security, tech_support) maintain an average tenure of ~45 months, compared to ~24–26 months for non-subscribers. Once customers integrate security and backup tools into their workflow, they are far less likely to leave.
 • Entertainment add-ons do not drive loyalty. Retention rates for streaming_tv (73.51%) and streaming_movies (73.10%) are nearly identical to those of non-subscribers (73.17% and 73.57%). Bundling streaming services increases average revenue per user (ARPU), but it does not stop customers from churning.
@@ -82,52 +82,15 @@ Customer Retention & Churn Dynamics
 
 <img width="1000" height="800" alt="servi_produ" src="https://github.com/user-attachments/assets/5e7ffe5f-fbb7-48c2-8c95-791ef53fb0c7" />
 
+### c. Financial Impact & Contract Optimization
+
+
 • Primary Attrition Driver. Electronic check accounts for the highest churn across both billing preferences (31.1% and 26.8%), outpacing the overall segment average by +2.9 percentage points.
 • Billing Preference Buffer. Opting into "Yes" (blue) reduces churn across all four payment channels by an average of 2.1 percentage points, with the strongest protective effect appearing in Electronic check (-4.3 pts) and Bank transfer (-2.8 pts).
 • Automated Payment Stability. Bank transfer combined with the "Yes" billing preference represents the most stable cohort at 23.1% churn—an 8.0 percentage point improvement over the highest-risk segment (Electronic check / No).
 • Minimal Variance in Card & Mail. Credit card and Mailed check show almost no sensitivity to billing preference, with a spread of just 0.7 percentage points between "No" and "Yes" cohorts.
 
 <img width="1000" height="500" alt="finac_impac" src="https://github.com/user-attachments/assets/c8ceae9e-97a6-47c3-9308-b64e7f14d548" />
-
-
-
-1. Overall churn rate: 26.54% (1,869 churned customers)
-2. Customers in their first 19th months have the highest churn rate: 41.09%
-3. Month-to-Month contracts have the highest churn rate at approximately 28.0%
-4. Fiber Optic customers have the highest churn rate at approximately 27.78%
-5. Mailed Check customers have a lower churn rate than customers using Credit Card, Bank transfer or electric check
-
-| **Total Customers:** 7043 |
-| --- |
-| **Churned Customers:** 1869 |
-| **Baseline Churn Rate:** 26.54% |
-
-
-<img width="938" height="500" alt="%last_month" src="https://github.com/user-attachments/assets/4003c2e3-2847-4184-8213-e7d39f6e83c5" />
-
-
-Churn Rate by Demographics 
-
-| churn | senior_citizen | dependents |Churn Rate (%) |
-| :--- | :---: | :---: | ---: |
-|0  |  0    |  No     |  29.60 |
-|1  |  0    |  Yes    |  16.05 |
-|2  | 1     |  No     |  32.64 |
-|3  | 1     |  Yes    |  19.78 |
-
-
-
-
-<img width="900" height="800" alt="sub_1" src="https://github.com/user-attachments/assets/66542262-45ef-49fc-b82b-d987f1e574fd" />
-
-
-### Services & Product Performance
-
-<img width="1000" height="800" alt="sub_2" src="https://github.com/user-attachments/assets/526f048d-7fed-4611-8474-5f8a5a74f283" />
-
-
-### Financial Impact & Contract Optimization
-<img width="900" height="900" alt="sub_3" src="https://github.com/user-attachments/assets/0f70f9e5-19e6-4f22-8a95-989993c513df" />
 
 
 ## Recommendations
