@@ -76,19 +76,19 @@ This dataset contains customer-level records from a telecommunications company. 
 
  ### b. Core Insights & Analytical Takeaways
 
-• Utility add-ons create high switching costs. Customers subscribed to utility services (online_backup, online_security, tech_support) maintain an average tenure of ~45 months, compared to ~24–26 months for non-subscribers. Once customers integrate security and backup tools into their workflow, they are far less likely to leave.
-• Entertainment add-ons do not drive loyalty. Retention rates for streaming_tv (73.51%) and streaming_movies (73.10%) are nearly identical to those of non-subscribers (73.17% and 73.57%). Bundling streaming services increases average revenue per user (ARPU), but it does not stop customers from churning.
-• Electronic checks carry the highest friction. Among payment preferences, Electronic check shows the highest red-bar value (31.1) and the largest gap between groups (4.3 points), flagging it as a key risk area compared to automated methods like Credit card (26.3 vs. 25.6).
+- Utility add-ons create high switching costs. Customers subscribed to utility services (online_backup, online_security, tech_support) maintain an average tenure of ~45 months, compared to ~24–26 months for non-subscribers. Once customers integrate security and backup tools into their workflow, they are far less likely to leave.
+- Entertainment add-ons do not drive loyalty. Retention rates for streaming_tv (73.51%) and streaming_movies (73.10%) are nearly identical to those of non-subscribers (73.17% and 73.57%). Bundling streaming services increases average revenue per user (ARPU), but it does not stop customers from churning.
+- Electronic checks carry the highest friction. Among payment preferences, Electronic check shows the highest red-bar value (31.1) and the largest gap between groups (4.3 points), flagging it as a key risk area compared to automated methods like Credit card (26.3 vs. 25.6).
 
 <img width="1000" height="800" alt="servi_produ" src="https://github.com/user-attachments/assets/5e7ffe5f-fbb7-48c2-8c95-791ef53fb0c7" />
 
 ### c. Financial Impact & Contract Optimization
 
 
-• Primary Attrition Driver. Electronic check accounts for the highest churn across both billing preferences (31.1% and 26.8%), outpacing the overall segment average by +2.9 percentage points.
-• Billing Preference Buffer. Opting into "Yes" (blue) reduces churn across all four payment channels by an average of 2.1 percentage points, with the strongest protective effect appearing in Electronic check (-4.3 pts) and Bank transfer (-2.8 pts).
-• Automated Payment Stability. Bank transfer combined with the "Yes" billing preference represents the most stable cohort at 23.1% churn—an 8.0 percentage point improvement over the highest-risk segment (Electronic check / No).
-• Minimal Variance in Card & Mail. Credit card and Mailed check show almost no sensitivity to billing preference, with a spread of just 0.7 percentage points between "No" and "Yes" cohorts.
+- Primary Attrition Driver. Electronic check accounts for the highest churn across both billing preferences (31.1% and 26.8%), outpacing the overall segment average by +2.9 percentage points.
+- Billing Preference Buffer. Opting into "Yes" (blue) reduces churn across all four payment channels by an average of 2.1 percentage points, with the strongest protective effect appearing in Electronic check (-4.3 pts) and Bank transfer (-2.8 pts).
+- Automated Payment Stability. Bank transfer combined with the "Yes" billing preference represents the most stable cohort at 23.1% churn—an 8.0 percentage point improvement over the highest-risk segment (Electronic check / No).
+- Minimal Variance in Card & Mail. Credit card and Mailed check show almost no sensitivity to billing preference, with a spread of just 0.7 percentage points between "No" and "Yes" cohorts.
 
 <img width="1000" height="500" alt="finac_impac" src="https://github.com/user-attachments/assets/c8ceae9e-97a6-47c3-9308-b64e7f14d548" />
 
@@ -97,26 +97,26 @@ This dataset contains customer-level records from a telecommunications company. 
 
 1. Customer Churn Rate by Contract Type
   
-1. Fix Ambiguous Labels: Add explicit x-axis and y-axis titles to the Demographics and Tenure charts, and replace binary 0/1 ticks with human-readable labels (e.g., Non-Senior vs. Senior).
-2. Smooth the Tenure Trend: Apply a rolling average (e.g., 3-month or 6-month moving average) or group tenure into cohorts (0–6 mos, 6–12 mos, 1–2 yrs, 2+ yrs) to reduce the visual noise in the bottom chart and highlight the macro trend.
-3. Target Early-Tenure Month-to-Month Users: Focus retention campaigns (such as discounted annual contract upgrades or onboarding check-ins) on month-to-month subscribers within their first 20 months, especially those in the "No" demographic segment.
+- Fix Ambiguous Labels: Add explicit x-axis and y-axis titles to the Demographics and Tenure charts, and replace binary 0/1 ticks with human-readable labels (e.g., Non-Senior vs. Senior).
+-  Smooth the Tenure Trend: Apply a rolling average (e.g., 3-month or 6-month moving average) or group tenure into cohorts (0–6 mos, 6–12 mos, 1–2 yrs, 2+ yrs) to reduce the visual noise in the bottom chart and highlight the macro trend.
+- Target Early-Tenure Month-to-Month Users: Focus retention campaigns (such as discounted annual contract upgrades or onboarding check-ins) on month-to-month subscribers within their first 20 months, especially those in the "No" demographic segment.
 
 
 2. Strategic Recommendations
 
-1. Bundle Tech Add-ons into Onboarding:
+- Bundle Tech Add-ons into Onboarding:
 	• Since Online Security, Tech Support, and Online Backup nearly double customer lifespan, offer a free 3-to-6-month trial of these services to new subscribers or bundle them into base tiers to lock in early stickiness.
-2. Reposition Streaming Services as Acquisition Perks, Not Retention Tools:
+- Reposition Streaming Services as Acquisition Perks, Not Retention Tools:
 	• Because Streaming TV and Streaming Movies have flat retention rates (~73%), avoid spending retention budgets discounting them for at-risk customers. Instead, use them as top-of-funnel acquisition incentives or pair them with high-retention tech add-ons.
-3. Audit the Electronic Check Segment:
+- Audit the Electronic Check Segment:
 	• Electronic check users historically carry the highest churn risk in this dataset. Investigate friction points in the manual e-check billing flow and incentivize customers to switch to auto-pay (Bank Transfer or Credit Card) via small monthly bill credits.
 
 
 3. Financial Impact & Contract Optimization"
 
-1. Incentivize Payment Migration. Target Electronic check users—especially the 31.1% "No" cohort—with small billing credits or loyalty perks to transition them toward automated Bank transfer or Credit card setups.
-2. Drive "Yes" Billing Enrollment. Implement a default opt-in flow during onboarding and renewal to capture the 2.1 percentage point average retention lift seen in the blue cohort.
-3. Prioritize High-MRR At-Risk Accounts. Cross-reference the Electronic check segment against the $121k in departed Monthly Recurring Revenue (shown in the adjacent chart) to focus retention outreach on high-value accounts first.
+- Incentivize Payment Migration. Target Electronic check users—especially the 31.1% "No" cohort—with small billing credits or loyalty perks to transition them toward automated Bank transfer or Credit card setups.
+- Drive "Yes" Billing Enrollment. Implement a default opt-in flow during onboarding and renewal to capture the 2.1 percentage point average retention lift seen in the blue cohort.
+- Prioritize High-MRR At-Risk Accounts. Cross-reference the Electronic check segment against the $121k in departed Monthly Recurring Revenue (shown in the adjacent chart) to focus retention outreach on high-value accounts first.
 
 
 
