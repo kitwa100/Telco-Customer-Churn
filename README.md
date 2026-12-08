@@ -119,9 +119,3 @@ This dataset contains customer-level records from a telecommunications company. 
 - Prioritize High-MRR At-Risk Accounts. Cross-reference the Electronic check segment against the $121k in departed Monthly Recurring Revenue (shown in the adjacent chart) to focus retention outreach on high-value accounts first.
 
 
-
-1. Improve onboarding and retention activity during the first six months.
-2. Encourage eligible Month-to-Month customers to move to longer contracts.
-3. Investigate Fiber Optic pricing, service quality, and support experience.
-4. Strengthen device offers, data plans, and competitor-focused retention campaigns.
-5. Improve customer-support interactions through service training.
