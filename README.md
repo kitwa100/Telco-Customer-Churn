@@ -70,7 +70,41 @@ This dataset contains customer-level records from a telecommunications company. 
 - Insight: Customers lacking the "Yes" attribute (such as having a Partner, Dependents, or a specific add-on/demographic flag) exhibit nearly double the churn/metric value of those who have it. Additionally, Category 1 (likely SeniorCitizen = 1) shows slightly elevated numbers across both "No" and "Yes" segments compared to Category 0.
 - Data/Chart Note: The x-axis (0 and 1) and the legend (No and Yes) are currently unlabelled regarding which specific demographic columns they represent. Adding explicit axis titles (e.g., Senior Citizen Status and Has Partner/Dependents) will make this chart immediately readable for stakeholders.
 
+  -
+1. Contract Type & Attrition Risk
+
+The top-right chart (Customer Churn Rate by Contract Type) shows a clear inverse relationship between contract commitment and churn:
+- Month-to-month contracts experience the highest attrition at 28.0%.
+- One-year contracts reduce churn slightly to 25.5%.
+- Two-year contracts offer the strongest retention, lowering churn to 22.1%.
+KPI Takeaway: Moving subscribers from month-to-month plans to annual or two-year agreements yields a 2.5 to 5.9 percentage point reduction in churn, though the drop is unusually flat compared to standard industry benchmarks (where month-to-month churn is typically significantly higher than multi-year contracts).
+
+2. Demographic & Household Impact
+
+The top-left chart (Impact of Demographics on Subscriber Churn) tracks a metric across binary categories (0 vs. 1 on the x-axis, and No vs. Yes in the legend—typically representing attributes like SeniorCitizen and Partner or Dependents):
+- Group 0 ("No" vs. "Yes"): Values drop sharply from 29.6 (No) to 16.05 (Yes).
+- Group 1 ("No" vs. "Yes"): Values follow the same pattern, dropping from 32.64 (No) to 19.78 (Yes).
+- KPI Takeaway: Subscribers in the "No" category consistently show roughly 1.6x to 1.8x higher values than those in the "Yes" category. If the y-axis represents churn rate (%), customers without partners/dependents (No) and senior citizens (1) represent your highest-risk demographic segments.
+
+3. Early-Tenure Volatility
+
+The bottom chart (Customer Churn Explodes for Fresh Subscribers) plots a metric across a 0 to 72 scale (standard monthly tenure in telecom datasets):
+- Early Spike (Months 1–20): The metric surges rapidly from 18 at month 0 to a peak of 41 around month 19, exhibiting extreme volatility between 21 and 41.
+- Mid-to-Late Stabilization (Months 20–72): After month 20, the trend line gradually settles into a lower band, mostly fluctuating between 16 and 34, ending around 22 at month 72.
+- KPI Takeaway: While the title states churn "explodes for fresh subscribers," the data actually shows a delayed spike peaking around months 15–20 rather than immediate month-1 drop-off, suggesting a critical post-onboarding or promotional-period expiration window.
+
+Data Visualization & Metric Anomalies to Fix
+
+Before presenting these KPIs to stakeholders, note three structural issues in the chart's current aggregation:
+1. Unlabeled Axes & Units: The top-left and bottom charts lack y-axis percentage signs and x-axis labels (e.g., Tenure in Months, Senior Citizen), making it unclear whether the numbers represent churn percentages or average monthly charges.
+2. Chart-Title Mismatch (Bottom): The title claims churn explodes for fresh subscribers, which normally corresponds to a downward-sloping curve starting high at tenure 0–5. Because this line starts low (18), spikes at 20 (41), and remains noisy throughout, verify that the y-axis is plotting Churn Rate (%) rather than Average Monthly Charges ($) or raw churn counts.
+3. Flat Contract Spread (Top-Right): In standard telecom benchmarks (including the IBM Telco dataset), month-to-month churn is typically ~42% while two-year churn is ~3%. A narrow spread of 28.0% vs. 22.1% suggests the underlying data may be filtered, sampled, or aggregated using a different denominator (such as share of total churn rather than segment churn rate).
+
+
 <img width="900" height="800" alt="cust_retern" src="https://github.com/user-attachments/assets/fffa2601-8c21-4ac9-b01d-50b484fae0e1" />
+
+
+
 
 
 
