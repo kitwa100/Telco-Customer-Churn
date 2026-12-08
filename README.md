@@ -51,6 +51,9 @@ This dataset contains customer-level records from a telecommunications company. 
 3. How significantly does a one-year or two-year contract reduce churn compared to a month-to-month plan?
    
 ## Insights
+
+Customer Retention & Churn Dynamics
+
 1. The top-right chart (Customer Churn Rate by Contract Type) shows a clear inverse relationship between contract commitment and churn:
 - Month-to-month contracts experience the highest attrition at 28.0%.
 - One-year contracts reduce churn slightly to 25.5%.
