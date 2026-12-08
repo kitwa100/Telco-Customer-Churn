@@ -51,6 +51,29 @@ This dataset contains customer-level records from a telecommunications company. 
 3. How significantly does a one-year or two-year contract reduce churn compared to a month-to-month plan?
    
 ## Insights
+
+1. Customer Churn Rate by Contract Type
+
+- Finding: Month-to-month contracts have the highest churn rate at 28.0%, followed by One-year contracts at 25.5%, and Two-year contracts at 22.1%.
+- Insight: Longer commitment periods visibly reduce attrition, though the drop-off between contract tiers here is relatively gradual (a 5.9 percentage point spread from shortest to longest).
+- Data/Chart Note: Notice that the churn rates across all three tiers are unusually compressed around ~22%–28% (in standard Telco datasets, month-to-month churn is typically much higher than two-year churn). Double-check your aggregation logic (e.g., whether you are plotting mean() of a binary churn flag vs. mean() of tenure or monthly charges) to ensure this reflects true churn rates.
+
+2. Customer Churn Explodes for Fresh Subscribers
+
+- Finding: The line chart shows significant volatility in the early months of tenure (0 to ~25 months), peaking sharply around month 19 (value ~41) before stabilizing into a lower, narrower band between months 25 and 70.
+- Insight: Subscribers are most vulnerable during their first two years. Once a customer passes the ~24-month mark, retention behavior becomes much more predictable and less prone to sudden spikes.
+- Data/Chart Note: The x-axis appears to represent tenure (months), while the y-axis values hover around 16–41. Verify whether the y-axis is plotting a percentage churn rate or an average metric (like average monthly charges of churned users), as the y-axis lacks a label.
+
+3. Impact of Demographics on Subscriber Churn
+
+- Finding: Across both demographic categories (0 and 1 on the x-axis), the "No" group consistently shows a significantly higher metric (29.6 and 32.64) than the "Yes" group (16.05 and 19.78).
+- Insight: Customers lacking the "Yes" attribute (such as having a Partner, Dependents, or a specific add-on/demographic flag) exhibit nearly double the churn/metric value of those who have it. Additionally, Category 1 (likely SeniorCitizen = 1) shows slightly elevated numbers across both "No" and "Yes" segments compared to Category 0.
+- Data/Chart Note: The x-axis (0 and 1) and the legend (No and Yes) are currently unlabelled regarding which specific demographic columns they represent. Adding explicit axis titles (e.g., Senior Citizen Status and Has Partner/Dependents) will make this chart immediately readable for stakeholders.
+
+<img width="900" height="800" alt="cust_retern" src="https://github.com/user-attachments/assets/fffa2601-8c21-4ac9-b01d-50b484fae0e1" />
+
+
+
 1. Overall churn rate: 26.54% (1,869 churned customers)
 2. Customers in their first 19th months have the highest churn rate: 41.09%
 3. Month-to-Month contracts have the highest churn rate at approximately 28.0%
@@ -91,6 +114,12 @@ Churn Rate by Demographics
 
 
 ## Recommendations
+1. Fix Ambiguous Labels: Add explicit x-axis and y-axis titles to the Demographics and Tenure charts, and replace binary 0/1 ticks with human-readable labels (e.g., Non-Senior vs. Senior).
+2. Smooth the Tenure Trend: Apply a rolling average (e.g., 3-month or 6-month moving average) or group tenure into cohorts (0–6 mos, 6–12 mos, 1–2 yrs, 2+ yrs) to reduce the visual noise in the bottom chart and highlight the macro trend.
+3. Target Early-Tenure Month-to-Month Users: Focus retention campaigns (such as discounted annual contract upgrades or onboarding check-ins) on month-to-month subscribers within their first 20 months, especially those in the "No" demographic segment.
+
+
+
 1. Improve onboarding and retention activity during the first six months.
 2. Encourage eligible Month-to-Month customers to move to longer contracts.
 3. Investigate Fiber Optic pricing, service quality, and support experience.
