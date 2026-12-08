@@ -55,17 +55,17 @@ This dataset contains customer-level records from a telecommunications company. 
 - Month-to-month contracts experience the highest attrition at 28.0%.
 - One-year contracts reduce churn slightly to 25.5%.
 - Two-year contracts offer the strongest retention, lowering churn to 22.1%.
-KPI Takeaway: Moving subscribers from month-to-month plans to annual or two-year agreements yields a 2.5 to 5.9 percentage point reduction in churn, though the drop is unusually flat compared to standard industry benchmarks (where month-to-month churn is typically significantly higher than multi-year contracts).
+##### KPI Takeaway: Moving subscribers from month-to-month plans to annual or two-year agreements yields a 2.5 to 5.9 percentage point reduction in churn, though the drop is unusually flat compared to standard industry benchmarks (where month-to-month churn is typically significantly higher than multi-year contracts).
 
 2. The top-left chart (Impact of Demographics on Subscriber Churn) tracks a metric across binary categories (0 vs. 1 on the x-axis, and No vs. Yes in the legend—typically representing attributes like SeniorCitizen and Partner or Dependents):
 - Group 0 ("No" vs. "Yes"): Values drop sharply from 29.6 (No) to 16.05 (Yes).
 - Group 1 ("No" vs. "Yes"): Values follow the same pattern, dropping from 32.64 (No) to 19.78 (Yes).
-- KPI Takeaway: Subscribers in the "No" category consistently show roughly 1.6x to 1.8x higher values than those in the "Yes" category. If the y-axis represents churn rate (%), customers without partners/dependents (No) and senior citizens (1) represent your highest-risk demographic segments.
+##### KPI Takeaway: Subscribers in the "No" category consistently show roughly 1.6x to 1.8x higher values than those in the "Yes" category. If the y-axis represents churn rate (%), customers without partners/dependents (No) and senior citizens (1) represent your highest-risk demographic segments.
 
 3. The bottom chart (Customer Churn Explodes for Fresh Subscribers) plots a metric across a 0 to 72 scale (standard monthly tenure in telecom datasets):
 - Early Spike (Months 1–20): The metric surges rapidly from 18 at month 0 to a peak of 41 around month 19, exhibiting extreme volatility between 21 and 41.
 - Mid-to-Late Stabilization (Months 20–72): After month 20, the trend line gradually settles into a lower band, mostly fluctuating between 16 and 34, ending around 22 at month 72.
-- KPI Takeaway: While the title states churn "explodes for fresh subscribers," the data actually shows a delayed spike peaking around months 15–20 rather than immediate month-1 drop-off, suggesting a critical post-onboarding or promotional-period expiration window.
+##### KPI Takeaway: While the title states churn "explodes for fresh subscribers," the data actually shows a delayed spike peaking around months 15–20 rather than immediate month-1 drop-off, suggesting a critical post-onboarding or promotional-period expiration window.
 
 
 <img width="900" height="800" alt="cust_retern" src="https://github.com/user-attachments/assets/fffa2601-8c21-4ac9-b01d-50b484fae0e1" />
