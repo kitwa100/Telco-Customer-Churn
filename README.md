@@ -115,6 +115,14 @@ Before presenting these KPIs to stakeholders, note three structural issues in th
 
 <img width="1000" height="800" alt="servi_produ" src="https://github.com/user-attachments/assets/5e7ffe5f-fbb7-48c2-8c95-791ef53fb0c7" />
 
+• Primary Attrition Driver. Electronic check accounts for the highest churn across both billing preferences (31.1% and 26.8%), outpacing the overall segment average by +2.9 percentage points.
+• Billing Preference Buffer. Opting into "Yes" (blue) reduces churn across all four payment channels by an average of 2.1 percentage points, with the strongest protective effect appearing in Electronic check (-4.3 pts) and Bank transfer (-2.8 pts).
+• Automated Payment Stability. Bank transfer combined with the "Yes" billing preference represents the most stable cohort at 23.1% churn—an 8.0 percentage point improvement over the highest-risk segment (Electronic check / No).
+• Minimal Variance in Card & Mail. Credit card and Mailed check show almost no sensitivity to billing preference, with a spread of just 0.7 percentage points between "No" and "Yes" cohorts.
+
+<img width="1000" height="500" alt="finac_impac" src="https://github.com/user-attachments/assets/c8ceae9e-97a6-47c3-9308-b64e7f14d548" />
+
+
 
 1. Overall churn rate: 26.54% (1,869 churned customers)
 2. Customers in their first 19th months have the highest churn rate: 41.09%
@@ -173,6 +181,12 @@ Churn Rate by Demographics
 3. Audit the Electronic Check Segment:
 	• Electronic check users historically carry the highest churn risk in this dataset. Investigate friction points in the manual e-check billing flow and incentivize customers to switch to auto-pay (Bank Transfer or Credit Card) via small monthly bill credits.
 
+
+3. Financial Impact & Contract Optimization"
+
+1. Incentivize Payment Migration. Target Electronic check users—especially the 31.1% "No" cohort—with small billing credits or loyalty perks to transition them toward automated Bank transfer or Credit card setups.
+2. Drive "Yes" Billing Enrollment. Implement a default opt-in flow during onboarding and renewal to capture the 2.1 percentage point average retention lift seen in the blue cohort.
+3. Prioritize High-MRR At-Risk Accounts. Cross-reference the Electronic check segment against the $121k in departed Monthly Recurring Revenue (shown in the adjacent chart) to focus retention outreach on high-value accounts first.
 
 
 
