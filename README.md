@@ -12,6 +12,12 @@
 ## Project overview
 This dataset contains customer-level records from a telecommunications company. It tracks a fictional telecommunications company's customer profiles to analyze retention and predict churn. Each row represents a single customer with service usage, contract details, billing information, and a binary churn label. The data is structured to track operational, financial, and behavioral health metrics. 
 
+##### Key Analytical Takeaways
+
+- Electronic Check Vulnerability: Electronic check is the primary driver of payment-related attrition. Even the better-performing "Yes" group (26.8%) has a higher churn rate than any segment in the other three payment categories.
+- Consistent "Yes" Advantage: Across every single payment method, customers in the "Yes" (blue) category churn at lower rates than those in the "No" (red) category.
+- Automated Payment Stability: Automated methods—specifically Bank transfer ("Yes" at 23.1%) and Credit card ("Yes" at 25.6%)—demonstrate stronger retention stability compared to manual electronic checks.
+
 ## Data sources
 - Project Jupyter notebook
   
