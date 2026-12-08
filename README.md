@@ -51,26 +51,6 @@ This dataset contains customer-level records from a telecommunications company. 
 3. How significantly does a one-year or two-year contract reduce churn compared to a month-to-month plan?
    
 ## Insights
-
-1. Customer Churn Rate by Contract Type
-
-- Finding: Month-to-month contracts have the highest churn rate at 28.0%, followed by One-year contracts at 25.5%, and Two-year contracts at 22.1%.
-- Insight: Longer commitment periods visibly reduce attrition, though the drop-off between contract tiers here is relatively gradual (a 5.9 percentage point spread from shortest to longest).
-- Data/Chart Note: Notice that the churn rates across all three tiers are unusually compressed around ~22%–28% (in standard Telco datasets, month-to-month churn is typically much higher than two-year churn). Double-check your aggregation logic (e.g., whether you are plotting mean() of a binary churn flag vs. mean() of tenure or monthly charges) to ensure this reflects true churn rates.
-
-2. Customer Churn Explodes for Fresh Subscribers
-
-- Finding: The line chart shows significant volatility in the early months of tenure (0 to ~25 months), peaking sharply around month 19 (value ~41) before stabilizing into a lower, narrower band between months 25 and 70.
-- Insight: Subscribers are most vulnerable during their first two years. Once a customer passes the ~24-month mark, retention behavior becomes much more predictable and less prone to sudden spikes.
-- Data/Chart Note: The x-axis appears to represent tenure (months), while the y-axis values hover around 16–41. Verify whether the y-axis is plotting a percentage churn rate or an average metric (like average monthly charges of churned users), as the y-axis lacks a label.
-
-3. Impact of Demographics on Subscriber Churn
-
-- Finding: Across both demographic categories (0 and 1 on the x-axis), the "No" group consistently shows a significantly higher metric (29.6 and 32.64) than the "Yes" group (16.05 and 19.78).
-- Insight: Customers lacking the "Yes" attribute (such as having a Partner, Dependents, or a specific add-on/demographic flag) exhibit nearly double the churn/metric value of those who have it. Additionally, Category 1 (likely SeniorCitizen = 1) shows slightly elevated numbers across both "No" and "Yes" segments compared to Category 0.
-- Data/Chart Note: The x-axis (0 and 1) and the legend (No and Yes) are currently unlabelled regarding which specific demographic columns they represent. Adding explicit axis titles (e.g., Senior Citizen Status and Has Partner/Dependents) will make this chart immediately readable for stakeholders.
-
-  -
 1. Contract Type & Attrition Risk
 
 The top-right chart (Customer Churn Rate by Contract Type) shows a clear inverse relationship between contract commitment and churn:
@@ -102,9 +82,6 @@ Before presenting these KPIs to stakeholders, note three structural issues in th
 
 
 <img width="900" height="800" alt="cust_retern" src="https://github.com/user-attachments/assets/fffa2601-8c21-4ac9-b01d-50b484fae0e1" />
-
-
-
 
 
  Core Insights & Analytical Takeaways
